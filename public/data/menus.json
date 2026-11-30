@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:20:47.725026+09:00",
+  "updatedAt": "2026-11-30T13:29:21.481600+09:00",
   "restaurants": [
     {
       "id": "jeongdam",
@@ -7,11 +7,11 @@
       "source": "kakao",
       "sourceUrl": "https://pf.kakao.com/_vKxgdn/posts",
       "type": "daily",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "images": [
-        "data/images/jeongdam-2026-11-29-0-b4430e72.png"
+        "data/images/jeongdam-2026-11-30-0-e42932a0.jpg"
       ],
-      "scrapedAt": "2026-11-29T16:28:31.054462+09:00"
+      "scrapedAt": "2026-11-30T13:29:07.385017+09:00"
     },
     {
       "id": "schmaus",
@@ -19,11 +19,11 @@
       "source": "kakao",
       "sourceUrl": "https://pf.kakao.com/_CiVis/posts",
       "type": "daily",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "images": [
-        "data/images/schmaus-2026-11-29-0-6f43b01a.jpg"
+        "data/images/schmaus-2026-11-30-0-5fb78dc0.jpg"
       ],
-      "scrapedAt": "2026-11-29T16:28:44.775054+09:00"
+      "scrapedAt": "2026-11-30T13:29:21.411191+09:00"
     },
     {
       "id": "dongseo",
