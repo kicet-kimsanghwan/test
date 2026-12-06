@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:15:27.618808+09:00",
+  "updatedAt": "2026-12-06T13:20:32.372963+09:00",
   "restaurants": [
     {
       "id": "jeongdam",
@@ -11,7 +11,7 @@
       "images": [
         "data/images/jeongdam-2026-12-06-0-f1d527f0.jpg"
       ],
-      "scrapedAt": "2026-12-06T13:15:19.572009+09:00"
+      "scrapedAt": "2026-12-06T13:20:22.168287+09:00"
     },
     {
       "id": "schmaus",
@@ -23,7 +23,7 @@
       "images": [
         "data/images/schmaus-2026-12-06-0-2e006308.jpg"
       ],
-      "scrapedAt": "2026-12-06T13:15:27.577309+09:00"
+      "scrapedAt": "2026-12-06T13:20:32.342161+09:00"
     },
     {
       "id": "dongseo",
