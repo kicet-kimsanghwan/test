@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:34:15.558697+09:00",
+  "updatedAt": "2026-12-07T13:10:50.762625+09:00",
   "restaurants": [
     {
       "id": "jeongdam",
@@ -29,51 +29,49 @@
       "id": "dongseo",
       "name": "동서대 구내식당",
       "source": "naver",
-      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224498007872",
+      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224506914439",
       "type": "weekly",
-      "weekOf": "2026-11-30",
+      "weekOf": "2026-12-07",
       "images": [
-        "data/images/dongseo-2026-11-30-0-e2fe1030.jpg"
+        "data/images/dongseo-2026-12-07-0-6f680e7c.jpg"
       ],
-      "scrapedAt": "2026-11-30T13:08:05.974592+09:00",
+      "scrapedAt": "2026-12-07T13:10:50.602211+09:00",
       "note": ""
     },
     {
       "id": "dawa",
       "name": "다와푸드 에이스하이테크21",
       "source": "naver",
-      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224498007872",
+      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224506914439",
       "type": "weekly",
-      "weekOf": "2026-11-30",
+      "weekOf": "2026-12-07",
       "images": [
-        "data/images/dawa-2026-11-30-0-1bd19dee.jpg"
+        "data/images/dawa-2026-12-07-0-367ff6d6.png"
       ],
-      "scrapedAt": "2026-11-30T13:08:05.993742+09:00",
+      "scrapedAt": "2026-12-07T13:10:50.733322+09:00",
       "note": ""
     },
     {
       "id": "byucksan",
       "name": "벽산e센텀클래스원 구내식당",
       "source": "naver",
-      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224498007872",
+      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224506914439",
       "type": "weekly",
-      "weekOf": "2026-11-30",
+      "weekOf": "2026-12-07",
       "images": [],
-      "scrapedAt": "2026-11-30T13:08:05.993765+09:00",
+      "scrapedAt": "2026-12-07T13:10:50.733346+09:00",
       "note": "식단표 사진을 찾지 못함 — 원문 링크 확인"
     },
     {
       "id": "video",
       "name": "부산 영상산업센터 구내식당",
       "source": "naver",
-      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224498007872",
+      "sourceUrl": "https://m.blog.naver.com/hongkongbus/224506914439",
       "type": "weekly",
-      "weekOf": "2026-11-30",
-      "images": [
-        "data/images/video-2026-11-30-0-356e87a8.jpg"
-      ],
-      "scrapedAt": "2026-11-30T13:08:06.024422+09:00",
-      "note": ""
+      "weekOf": "2026-12-07",
+      "images": [],
+      "scrapedAt": "2026-12-07T13:10:50.733351+09:00",
+      "note": "식단표 사진을 찾지 못함 — 원문 링크 확인"
     }
   ],
   "errors": {
@@ -82,7 +80,7 @@
     "dongseo": null,
     "dawa": null,
     "byucksan": "식단표 사진을 찾지 못함 — 원문 링크 확인",
-    "video": null,
+    "video": "식단표 사진을 찾지 못함 — 원문 링크 확인",
     "naver_weekly": null
   }
 }
