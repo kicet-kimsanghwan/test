@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:21:57.290319+09:00",
+  "updatedAt": "2026-12-16T20:42:01.356918+09:00",
   "restaurants": [
     {
       "id": "jeongdam",
@@ -11,7 +11,7 @@
       "images": [
         "data/images/jeongdam-2026-12-16-0-f1d527f0.jpg"
       ],
-      "scrapedAt": "2026-12-16T19:17:23.377255+09:00"
+      "scrapedAt": "2026-12-16T20:41:43.741481+09:00"
     },
     {
       "id": "schmaus",
@@ -23,7 +23,7 @@
       "images": [
         "data/images/schmaus-2026-12-16-0-d21829ef.jpg"
       ],
-      "scrapedAt": "2026-12-16T19:17:41.886095+09:00"
+      "scrapedAt": "2026-12-16T20:42:01.311270+09:00"
     },
     {
       "id": "dongseo",
@@ -75,8 +75,8 @@
     }
   ],
   "errors": {
-    "jeongdam": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://pf.kakao.com/_vKxgdn/posts\", waiting until \"networkidle\"\n",
-    "schmaus": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://pf.kakao.com/_CiVis/posts\", waiting until \"networkidle\"\n",
+    "jeongdam": null,
+    "schmaus": null,
     "dongseo": null,
     "dawa": null,
     "byucksan": "식단표 사진을 찾지 못함 — 원문 링크 확인",
