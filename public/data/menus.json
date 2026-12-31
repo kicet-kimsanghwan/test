@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:51:47.487237+09:00",
+  "updatedAt": "2026-12-31T12:56:18.082147+09:00",
   "restaurants": [
     {
       "id": "jeongdam",
@@ -7,11 +7,11 @@
       "source": "kakao",
       "sourceUrl": "https://pf.kakao.com/_vKxgdn/posts",
       "type": "daily",
-      "date": "2026-02-25",
+      "date": "2026-12-31",
       "images": [
-        "data/images/jeongdam-2026-12-30-0-f1d527f0.jpg"
+        "data/images/jeongdam-2026-12-31-0-d458ac20.jpg"
       ],
-      "scrapedAt": "2026-12-30T15:28:02.608007+09:00"
+      "scrapedAt": "2026-12-31T12:55:57.319102+09:00"
     },
     {
       "id": "schmaus",
@@ -19,11 +19,11 @@
       "source": "kakao",
       "sourceUrl": "https://pf.kakao.com/_CiVis/posts",
       "type": "daily",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "images": [
-        "data/images/schmaus-2026-12-30-0-5edc02ef.jpg"
+        "data/images/schmaus-2026-12-31-0-c8ad4525.jpg"
       ],
-      "scrapedAt": "2026-12-30T15:28:23.805313+09:00"
+      "scrapedAt": "2026-12-31T12:56:18.043341+09:00"
     },
     {
       "id": "dongseo",
@@ -75,8 +75,8 @@
     }
   ],
   "errors": {
-    "jeongdam": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://pf.kakao.com/_vKxgdn/posts\", waiting until \"networkidle\"\n",
-    "schmaus": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://pf.kakao.com/_CiVis/posts\", waiting until \"networkidle\"\n",
+    "jeongdam": null,
+    "schmaus": null,
     "dongseo": null,
     "dawa": null,
     "byucksan": "식단표 사진을 찾지 못함 — 원문 링크 확인",
